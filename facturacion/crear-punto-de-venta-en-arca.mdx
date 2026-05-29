@@ -1,0 +1,49 @@
+---
+title: Cómo crear un Punto de Venta en ARCA
+description: Para emitir facturas con Suscribirte necesitás un punto de venta en tu cuenta de ARCA (ex-AFIP). Te guiamos paso a paso para crearlo y cargarlo.
+---
+
+Para crear facturas con Suscribirte, tenés que crear un punto de venta en tu cuenta de ARCA (ex-AFIP).
+
+<Info>Asegurate de ser **usuario de nivel 3 en ARCA**. Para verificarlo, [ingresá al sitio de ARCA](https://servicioscf.afip.gob.ar/publico/abc/ABCpaso2.aspx?id=5267802).</Info>
+
+<Steps>
+  <Step title="Iniciá sesión en ARCA">
+    Ingresá a [el sitio de ARCA](https://auth.afip.gob.ar/contribuyente_/login.xhtml) con tu CUIT y clave fiscal.
+  </Step>
+
+  <Step title="Accedé a Administración de Puntos de Venta">
+    Buscá **"Administración de Puntos de venta"** en el menú principal o con el buscador.
+  </Step>
+
+  <Step title="Seleccioná A/B/M de Punto de Venta">
+    Una vez que selecciones la empresa a representar, en el menú seleccioná **"A/B/M de Punto de Venta"**.
+  </Step>
+
+  <Step title="Agregá un nuevo punto de venta">
+    Hacé clic en **"Agregar"**.
+  </Step>
+
+  <Step title="Completá los datos del punto de venta">
+    - **Nombre de fantasía**: un nombre fácil de recordar (ej: "Suscribirte", "local 3").
+    - **Número**: elegí uno que no estés usando en otros canales.
+    - **Dominio Asociado**: dejalo en blanco.
+    - **Sistema**: según tu condición fiscal:
+
+      <Tabs>
+        <Tab title="Monotributista">**"Factura electrónica - Monotributo - Webservices"**.</Tab>
+        <Tab title="Responsable Inscripto">**"Factura electrónica - RECE - Webservices"**.</Tab>
+        <Tab title="IVA Exento">**"Facturación Electrónica - exento en IVA - WebServices"**.</Tab>
+      </Tabs>
+
+    <Warning>Antes de aceptar, **copiá y guardá el número de punto de venta**. Lo vas a necesitar en el siguiente paso.</Warning>
+  </Step>
+
+  <Step title="Cargá el punto de venta en Suscribirte">
+    Volvé a Suscribirte → **Tienda → Integraciones → ARCA → Ver detalles**, y cargá el punto de venta que creaste.
+  </Step>
+</Steps>
+
+### Artículos relacionados
+
+- [Cómo delegar la facturación electrónica en ARCA](/facturacion/delegar-en-arca)
